@@ -12,7 +12,7 @@ My work covers the full project cycle: data preparation, baseline development, t
 - Open to: AI/ML, NLP, and Generative AI internships and early-career opportunities
 - Based in Alexandria, Egypt
 
-## Selected Projects
+## Projects
 
 ### [OpsHub](https://github.com/hazemmhassan/OpsHub)
 
