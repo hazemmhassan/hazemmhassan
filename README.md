@@ -1,67 +1,34 @@
 # Hazem Hassan
 
-## NLP & Generative AI | Computer & Communications Engineering Student at Alexandria University (Expected 2027)
+### AI engineer working on Arabic NLP and applied LLM systems
 
-## About
+Final-year Computer & Communications Engineering student at Alexandria University, graduating June 2027. Based in Alexandria, Egypt. I build in Python end to end: data preparation, model fine-tuning and evaluation, then the API and interface around it.
 
-I am a Computer & Communications Engineering student focused on applied machine learning, natural language processing, and generative AI, with a growing specialization in Arabic-language applications.
+Open to junior AI/ML, NLP and backend roles, remote or on-site in Egypt.
 
-My work covers the full project cycle: data preparation, baseline development, transformer fine-tuning, model evaluation, error analysis, and building usable applications around ML systems.
+[Portfolio](https://hazem-hassan-portfolio.pages.dev/) · [LinkedIn](https://linkedin.com/in/hazem-hassan19) · [Email](mailto:hazemhassan830@gmail.com) · [Hugging Face](https://huggingface.co/hazemmhassan)
 
-- Current experience: Generative AI Engineer Intern at NeuralSeek and NLP Engineer Intern at Elevvo
-- Current interests: transformer fine-tuning, retrieval-augmented generation, preference alignment, and Arabic NLP
-- Open to: AI/ML, NLP, and Generative AI internships and early-career opportunities
-- Based in Alexandria, Egypt
+---
 
-## Selected Projects
+## What I'm working on now
 
-### [Arabic Sentiment Classifier](https://github.com/hazemmhassan/arabic-sentiment-classifier)
+- **Graduation project:** fine-tuning Arabic language models (LoRA, QLoRA, full fine-tuning) to generate Egyptian Arabic dialogue, with an application for script writers.
+- Preparing for technical interviews: Python, SQL, data structures, and the systems behind the projects below.
 
-Three-class sentiment classification for approximately 21,000 human-annotated Arabic tweets. A TF-IDF and Logistic Regression baseline achieved 0.802 macro F1, while a fine-tuned AraBERT model reached 0.860. The project includes detailed error analysis, a model hosted on [Hugging Face](https://huggingface.co/hazemmhassan/arabic-sentiment-arabert), and a locally tested Gradio demo.
+## Selected projects
 
-`Python` `PyTorch` `Hugging Face` `AraBERT` `NLP`
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [OpsHub](https://github.com/hazemmhassan/OpsHub) | Bilingual request, approval and delivery platform for small teams. Authorisation on the server and in Postgres row-level security, decisions and delivery creation in one transaction, a durable delivery queue with leases and fencing tokens, HMAC-signed webhooks. Verified locally, not publicly hosted. | Next.js, TypeScript, Supabase/Postgres, FastAPI, n8n |
+| [Arabic Sentiment Classifier](https://github.com/hazemmhassan/arabic-sentiment-classifier) | Three-class sentiment on about 21,000 annotated Arabic tweets. Fine-tuned AraBERT reached 0.860 macro F1, up from 0.802 for a TF-IDF baseline, with error analysis on where it still fails. | Python, PyTorch, AraBERT, scikit-learn, Gradio |
+| [Elevvo NLP internship](https://github.com/hazemmhassan/Elevvo_Internship) | Four independent projects: topic modelling, extractive question answering, privacy-aware RAG over 220 resumes, and an autonomous text-to-SQL agent. Each with its own tests and reports. | LangChain, FAISS, BM25, Gemini, Streamlit |
+| [Weather Trend Forecasting](https://github.com/hazemmhassan/weather-forecast) | 140,000+ weather records, five forecasting approaches compared with MAE, RMSE and R², plus anomaly detection and geospatial analysis. | Python, SARIMA, XGBoost, LightGBM |
 
-### [Weather Trend Forecasting](https://github.com/hazemmhassan/weather-forecast)
+## Recent experience
 
-End-to-end analysis of a global weather dataset with more than 140,000 records. The project compares statistical and machine-learning forecasting approaches and includes anomaly detection, air-quality analysis, feature importance, and geospatial visualization.
+- **Lead Data Scientist and Backend Developer**, Fit My Day via PM Accelerator (Aug - Oct 2026)
+- **NLP Engineering Intern**, Elevvo Pathways (Aug - Sep 2026)
 
-`Python` `Scikit-learn` `XGBoost` `LightGBM` `SARIMA`
+## Tools I reach for
 
-### [Full-Stack Weather App](https://github.com/hazemmhassan/weather-app)
-
-React and Node.js weather application with MySQL persistence, REST APIs, location search, interactive maps, CRUD operations, and exports to JSON, CSV, PDF, XML, and Markdown.
-
-`React` `Node.js` `Express` `MySQL` `REST APIs`
-
-### [BBC News Topic Modeling](https://github.com/hazemmhassan/Elevvo_Internship)
-
-Unsupervised topic modeling for BBC news articles, comparing LDA and NMF with text preprocessing, coherence-based tuning, and interactive topic exploration.
-
-`Python` `NLP` `LDA` `NMF` `pyLDAvis`
-
-## Technical Skills
-
-**NLP & Generative AI:** Python, PyTorch, Hugging Face Transformers, AraBERT, LangChain, FAISS, RAG
-
-**Machine Learning & Data:** Scikit-learn, XGBoost, LightGBM, Statsmodels, Pandas, NumPy, SQL
-
-**Application Development:** React, Node.js, Express, MySQL, REST APIs, Docker
-
-**Additional Languages:** Java, C, MATLAB
-
-## Experience
-
-- Generative AI Engineer Intern - NeuralSeek
-- NLP Engineer Intern - Elevvo
-- Machine Learning Model Evaluator - Outlier
-- Product Manager Intern - PM Accelerator
-- Training programs - NTI and ITI
-
-## Certifications
-
-- AWS AI & ML Scholars - Amazon Web Services
-- NTI Data Analyst Track - National Telecommunication Institute
-
-## Contact
-
-[LinkedIn](https://linkedin.com/in/hazem-hassan19) | [Hugging Face](https://huggingface.co/hazemmhassan) | [Email](mailto:hazemhassan830@gmail.com)
+`Python` `PyTorch` `Hugging Face` `LangChain` `LangGraph` `FastAPI` `SQL` `Postgres` `Docker` `TypeScript` `Git`
