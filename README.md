@@ -1,6 +1,6 @@
 # Hazem Hassan
 
-## NLP & Generative AI | Computer & Communications Engineering Student at Alexandria University (Expected 2027)
+## NLP & Generative AI | Computer & Communications Engineering Student at Alexandria University (Expected June 2027)
 
 ## About
 
@@ -8,12 +8,17 @@ I am a Computer & Communications Engineering student focused on applied machine 
 
 My work covers the full project cycle: data preparation, baseline development, transformer fine-tuning, model evaluation, error analysis, and building usable applications around ML systems.
 
-- Recent experience: Lead Data Scientist and Backend Developer at Fit My Day via PM Accelerator (Aug - Oct 2026) and NLP Engineer Intern at Elevvo (Aug - Sep 2026)
 - Current interests: transformer fine-tuning, retrieval-augmented generation, preference alignment, and Arabic NLP
 - Open to: AI/ML, NLP, and Generative AI internships and early-career opportunities
 - Based in Alexandria, Egypt
 
 ## Selected Projects
+
+### [OpsHub](https://github.com/hazemmhassan/OpsHub)
+
+Bilingual request, approval and delivery platform for small teams. Authorisation is enforced on the server and in Postgres row-level security, decisions and delivery creation happen in one transaction, a durable delivery queue with leases and fencing tokens carries approved work, and webhooks are HMAC-signed. It runs locally and is not publicly hosted.
+
+`Next.js` `TypeScript` `Supabase/Postgres` `FastAPI` `n8n`
 
 ### [Arabic Sentiment Classifier](https://github.com/hazemmhassan/arabic-sentiment-classifier)
 
@@ -33,11 +38,11 @@ React and Node.js weather application with MySQL persistence, REST APIs, locatio
 
 `React` `Node.js` `Express` `MySQL` `REST APIs`
 
-### [BBC News Topic Modeling](https://github.com/hazemmhassan/Elevvo_Internship)
+### Egyptian Arabic Dialogue Generation
 
-Unsupervised topic modeling for BBC news articles, comparing LDA and NMF with text preprocessing, coherence-based tuning, and interactive topic exploration.
+In progress. Fine-tuning Arabic language models with LoRA, QLoRA and full fine-tuning to generate Egyptian Arabic dialogue, with an application for script writers.
 
-`Python` `NLP` `LDA` `NMF` `pyLDAvis`
+`Python` `PyTorch` `Hugging Face Transformers` `LoRA` `QLoRA`
 
 ## Technical Skills
 
@@ -51,10 +56,10 @@ Unsupervised topic modeling for BBC news articles, comparing LDA and NMF with te
 
 ## Experience
 
-- NLP Engineer Intern - Elevvo
-- Machine Learning Model Evaluator - Outlier
+- NLP Engineer Intern - Elevvo (Aug - Sep 2026)
+- Machine Learning Model Evaluator - Outlier (Nov 2024 - Jan 2025)
 - Lead Data Scientist and Backend Developer - Fit My Day via PM Accelerator (Aug - Oct 2026)
-- Training programs - NTI and ITI
+- Training programs - NTI (completed Sep 2025) 
 
 ## Certifications
 
